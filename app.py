@@ -7,7 +7,7 @@ from youtube_transcript_api import YouTubeTranscriptApi
 st.set_page_config(page_title="YouTube Summarizer", page_icon="🎥")
 st.title("🎥 YouTube Video Summarizer")
 
-MODEL = "llama-3.3-70b-versatile"
+MODEL = "openai/gpt-oss-120b"
 MAX_CHARS = 15000  # keeps us inside the free Groq limits
 
 # ---------- Sidebar: API key ----------
